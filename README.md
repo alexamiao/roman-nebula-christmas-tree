@@ -4,7 +4,7 @@ An animated Christmas card built from one of the first images ever released by N
 
 The colors are not a generic space palette. Every color in the galaxy, tree, ribbon, gifts, and lettering is sampled from Roman's view of the Carina Nebula Complex.
 
-![A particle Christmas tree with gifts and the words Merry Christmas 2026](merry-christmas-2026-nebula-tree.jpg)
+![A particle Christmas tree with gifts and the words Merry Christmas 2026](roman-nebula-christmas-tree.jpg)
 
 ## Live demo
 
